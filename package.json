@@ -1,0 +1,38 @@
+{
+  "name": "@tobwen/opencode-changelog",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that displays changelog entries via /changelog",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tobwen/opencode-changelog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tobwen/opencode-changelog/issues"
+  },
+  "homepage": "https://github.com/tobwen/opencode-changelog#readme",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": "^20 || ^22 || ^24"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.2.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.2.0",
+    "@types/node": "^24",
+    "typescript": "^5.9",
+    "vitest": "^4"
+  }
+}
